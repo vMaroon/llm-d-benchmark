@@ -107,7 +107,7 @@ metadata:
   name: ${LLMDBENCH_VLLM_COMMON_HF_TOKEN_NAME}
   namespace: ${LLMDBENCH_HARNESS_NAMESPACE}
 data:
-  HF_TOKEN: "$(echo ${LLMDBENCH_HF_TOKEN} | base64)"
+  HF_TOKEN: ""
 EOF
 
 llmdbench_execute_cmd "${LLMDBENCH_CONTROL_KCMD} apply -f $LLMDBENCH_CONTROL_WORK_DIR/setup/yamls/${LLMDBENCH_CURRENT_STEP}_namespace_sa_rbac_secret.yaml" ${LLMDBENCH_CONTROL_DRY_RUN} ${LLMDBENCH_CONTROL_VERBOSE}

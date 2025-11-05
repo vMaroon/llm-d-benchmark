@@ -1,24 +1,24 @@
 load:
   type: poisson
   stages:
-    - rate: 10
+    - rate: 30
       duration: 30
-    - rate: 20
+    - rate: 40
       duration: 30
-#    - rate: 43
-#      duration: 30
-#    - rate: 46
-#      duration: 30
-#    - rate: 49
-#      duration: 30
-#    - rate: 52
-#      duration: 30
-#    - rate: 55
-#      duration: 30
-#    - rate: 57
-#      duration: 30
-#    - rate: 60
-#      duration: 30
+    - rate: 50
+      duration: 30
+    - rate: 60
+      duration: 30
+    - rate: 70
+      duration: 30
+    - rate: 80
+      duration: 30
+    - rate: 90
+      duration: 50
+    - rate: 100
+      duration: 50
+    - rate: 120
+      duration: 100
 api:
   type: completion
   streaming: true
@@ -32,10 +32,10 @@ tokenizer:
 data:
   type: shared_prefix
   shared_prefix:
-    num_groups: 150               # Number of distinct shared prefixes
+    num_groups: 120               # Number of distinct shared prefixes
     num_prompts_per_group: 1      # Number of unique questions per shared prefix
     system_prompt_len: 6000       # Length of the shared prefix (in tokens)
-    question_len: 1000            # Length of the unique question part (in tokens)
+    question_len: 1300            # Length of the unique question part (in tokens)
     output_len: 1000              # Target length for the model's generated output (in tokens)
 report:
   request_lifecycle:

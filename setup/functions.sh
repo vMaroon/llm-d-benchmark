@@ -791,6 +791,10 @@ spec:
         cpu: "${LLMDBENCH_HARNESS_CPU_NR}"
         memory: ${LLMDBENCH_HARNESS_CPU_MEM}
     env:
+    - name: HF_HOME
+      value: /tmp/hfcache
+    - name: TRANSFORMERS_CACHE
+      value: /tmp/hfcache
     - name: LLMDBENCH_RUN_EXPERIMENT_LAUNCHER
       value: "1"
     - name: LLMDBENCH_RUN_EXPERIMENT_ANALYZE_LOCALLY
